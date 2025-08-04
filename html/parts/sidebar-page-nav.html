@@ -1,0 +1,20 @@
+<aside class="mc-sidebar-sections sticky top-2.5 mgt-20 shrink-0">
+  <h3 class="mgb-5 text-2xl" style="color: #afaffc">Navigation</h3>
+
+  <ul class="flex flex-col gap-y-2.5 text-base"></ul>
+</aside>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    const sidebarSectionsList = document.querySelector('.mc-sidebar-sections ul');
+    const sectionTitles = document.querySelectorAll('.mc-section > h2[id]');
+
+    sectionTitles.forEach((sectionTitle) => {
+      sidebarSectionsList.innerHTML += `
+      <li>
+        <a href="#${sectionTitle.getAttribute('id')}">${sectionTitle.textContent}</a>
+      </li>
+    `
+    });
+  });
+</script>

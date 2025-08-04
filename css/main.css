@@ -1,0 +1,54 @@
+*,
+*:before,
+*:after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+input,
+button,
+textarea,
+select {
+    background-color: transparent;
+    font: inherit;
+}
+
+a, button {
+    transition: color .3s ease;
+}
+
+button {
+    cursor: pointer;
+}
+
+svg {
+    flex-shrink: 0;
+}
+
+b {
+    font-weight: 600;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+body {
+    font-family: Roboto, sans-serif;
+    color: #000;
+    overflow-x: hidden;
+    @media (min-width: 587px) {
+        font-size: 18px;
+        line-height: 1.67;
+    }
+    @media (max-width: 586px) {
+        font-size: 16px;
+        line-height: 1.52;
+    }
+}
+

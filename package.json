@@ -1,0 +1,23 @@
+{
+  "name": "classes-v2",
+  "version": "1.0.0",
+  "description": "",
+  "main": "build-css.js",
+  "scripts": {
+    "build:scss": "node-sass scss -o css --output-style expanded",
+    "watch:scss": "node-sass scss -o css --output-style expanded --watch",
+    "build:css": "node build-css.js",
+    "watch:css": "node watch-css.js",
+    "test": "jest"
+  },
+  "author": "Fesovets Artem",
+  "license": "ISC",
+  "dependencies": {
+    "chokidar": "^3.5.3",
+    "node-html-parser": "^7.0.1"
+  },
+  "devDependencies": {
+    "jest": "^26.6.3",
+    "node-sass": "^4.14.1"
+  }
+}

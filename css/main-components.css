@@ -1,0 +1,112 @@
+html:has(.mc-page-wrapper) {
+    scroll-behavior: smooth;
+}
+
+.mc-page-wrapper .header {
+    display: none;
+}
+
+.mc-page-wrapper .page {
+    padding: 0;
+}
+
+.mc-container {
+    width: 1620px;
+}
+
+.mc-container-full-width {
+    width: 100%;
+    padding-left: 0;
+    padding-right: 0;
+    padding-top: 20px;
+}
+
+.mc-container-full-width .mc-sidebar-nav {
+    display: none;
+}
+
+.mc-container-full-width .mc-content {
+    width: 100%;
+}
+
+.mc-sidebar-nav a,
+.mc-sidebar-sections a {
+    color: #212529;
+}
+
+.mc-sidebar-nav a.active,
+.mc-sidebar-sections a.active {
+    font-weight: 600;
+}
+
+.mc-sidebar-nav a.active, .mc-sidebar-nav a:hover {
+    color: #2C64EB;
+}
+
+.mc-sidebar-sections a.active, .mc-sidebar-sections a:hover {
+    color: #539100;
+}
+
+.mc-inputs {
+    width: 680px;
+}
+
+.mc-inputs-lg {
+    width: 748px;
+}
+
+.mc-inputs .form__group {
+    margin-bottom: 0;
+}
+
+.mc-section-buttons table {
+    letter-spacing: .566px;
+}
+
+.mc-section-buttons td {
+    width: 47%;
+}
+
+.mc-section-buttons td[rowspan] {
+    width: 6%;
+}
+
+.copy-btn {
+    background: #272822;
+}
+
+.copy-btn.active {
+    cursor: default;
+}
+
+.mc-content .editor * {
+    text-align: left;
+}
+
+@media (min-width: 1200px) {
+    .mc-container {
+        display: flex;
+        gap: 30px;
+        align-items: flex-start;
+    }
+    .mc-container:not(:has(.mc-sidebar-sections ul li a)) .mc-sidebar-sections {
+        display: none;
+    }
+    .mc-sidebar-nav {
+        width: 150px;
+    }
+    .mc-sidebar-sections {
+        width: 200px;
+        order: 1;
+    }
+    .mc-content {
+        width: calc(100% - 147px);
+    }
+}
+
+@media (max-width: 1199px) {
+    .mc-sidebar-nav,
+    .mc-sidebar-sections {
+        display: none;
+    }
+}
